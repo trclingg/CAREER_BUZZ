@@ -1,0 +1,11 @@
+{
+	"user": "postgres",
+	"host": "localhost",
+	"database": "careerbuzz",
+	"password": "postgres", 
+	"port": 5432
+}
+
+
+
+

@@ -1,0 +1,656 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+  /* font-family: Georgia, "Times New Roman", Times, serif ; */
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    color: rgb(79, 45, 135);
+font-size: 18px;
+box-sizing: border-box !important;
+}
+/* blob */
+.blob {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: linear-gradient(
+    180deg,
+    rgba(47, 184, 255,0.42) 31.77%,
+    #0e294e 100%
+  );
+  /* mix-blend-mode:hard-light; */
+  mix-blend-mode: hue;
+  -webkit-animation: move 10s infinite alternate;
+          animation: move 10s infinite alternate;
+  transition: 5s cubic-bezier(0.07, 0.8, 0.16, 1);
+}
+
+.login-card:hover ~ .blob, .blob:hover {
+  width: 520px;
+  height: 520px;
+  -webkit-filter: blur(30px);
+          filter: blur(30px);
+  box-shadow:
+    inset 0 0 0 5px rgba(255,255,255, 0.6),
+    inset 100px 100px 0 0px #fa709a,
+    inset 200px 200px 0 0px #784ba8,
+    inset 300px 300px 0 0px #2b86c5;
+}
+
+@-webkit-keyframes move {
+  from {
+    transform: translate(-100px, -50px) rotate(-90deg);
+    border-radius: 24% 76% 35% 65% / 27% 36% 64% 73%;
+  }
+
+  to {
+    transform: translate(500px, 100px) rotate(-10deg);
+    border-radius: 76% 24% 33% 67% / 68% 55% 45% 32%;
+  }
+}
+
+@keyframes move {
+  from {
+    transform: translate(-100px, -50px) rotate(-90deg);
+    border-radius: 24% 76% 35% 65% / 27% 36% 64% 73%;
+  }
+
+  to {
+    transform: translate(500px, 100px) rotate(-10deg);
+    border-radius: 76% 24% 33% 67% / 68% 55% 45% 32%;
+  }
+}
+/* end blob */
+div {
+  box-sizing: border-box;
+}
+body {
+    background-color: #ffdeb1 !important;
+    background-image: 
+        radial-gradient(at 47% 33%, hsl(293.51, 100%, 62%) 0, transparent 59%), 
+        radial-gradient(at 82% 65%, hsl(51.22, 100%, 50%) 0, transparent 55%);
+    height: 100%;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+button:focus {
+  outline: none !important;  /* Remove the focus outline */
+}
+
+i:hover {
+    color: rgb(39, 34, 66);
+    scale: 1.05;
+}
+
+.bigFeed {
+  display: flex;
+  width: 100%;
+}
+.title {
+    font-size: 2.2rem;
+    /* margin-bottom: 1rem; */
+    font-family: cursive;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  
+  }
+
+  /* .btn.logout {
+    color: 
+  } */
+
+  #navbarSupportedContent {
+    display: flex;
+    justify-content:space-between;
+    padding-left: 40px;
+    
+  }
+
+  #postCompany:hover, #postJob:hover {
+    color: rgb(184, 34, 137);
+  }
+  #postCompany, #postJob {
+    font-weight: 400!important;
+    /* box-shadow: 0 0 5px rgba(0, 0, 0, 0.2); */
+    padding: 0.3rem 1rem;
+    /* border-radius: 1rem; */
+    
+    
+    /* color: lightslategray; */
+  }
+
+  #postCompany {
+    border-right: solid 2px rgba(0, 0, 0, 0.2);
+    /* margin-right: 1rem; */
+  }
+ 
+
+  #navbarSupportedContent a, .btn.logout {
+    color: rgb(79, 45, 135);
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 700;
+  }
+
+  .navbar  {
+    backdrop-filter: blur( 50px );
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.19);
+    /* background: rgba(255, 255, 255, 0.65); */
+    /* -webkit-backdrop-filter: blur( 18px ); */
+    /* border-bottom: 2px solid #4c08842c; Customize the color and thickness */
+  }
+
+  .jobCard {
+    margin: 0.5rem 1rem;
+    width: 90%;
+    min-height: 200px;
+    background: rgba(255, 255, 255, 0.842);
+    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+    backdrop-filter: blur( 18px );
+    -webkit-backdrop-filter: blur( 18px );
+    border: 1px solid rgba( 255, 255, 255, 0.18 );
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    z-index: 10;
+    
+  }
+
+  .jobCard {
+    font-family: Georgia, "Times New Roman", Times, serif !important;
+  }
+  .jobCard h2 {
+    font-family: Georgia, "Times New Roman", Times, serif ;
+    margin: 0px;
+    padding-right: 10px;
+  }
+
+  .jobCard p {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    margin-bottom: 5px;
+  }
+
+  .jobCard a {
+    color: rgb(79, 45, 135);
+  }
+  .jobCard .jobTitleDisplay {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    /* align-items:flex-end; */
+  }
+  .jobCard .companyDisplay {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .jobCard .infoDisplay {
+    display: flex;
+    justify-content: space-between;
+  }
+  .jobCard .descriptionDisplay {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  .jobCard .reactionDisplay {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+  }
+  .reactionDisplay {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+  }
+
+  .jobCard .reactions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .reactions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 21px;
+  }
+
+  .jobCard .userDisplay{
+    display: flex;
+    /* justify-content: end; */
+  }
+
+
+  /* .reviewInputCard .starReviews {
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  border-radius: 0.5em;
+  } */
+
+  .reviewDisplayCard .starReviews {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 25px;
+    color: purple;
+    }
+
+  .stars {
+    display: flex;
+    height: fit-content;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    padding: 0.3rem 1rem;
+    border-radius: 1.5rem;
+    
+  }
+
+  .stars > span.starReviewed {
+    color: rgb(255, 140, 0);
+  }
+  .star, .star-display {
+    font-size: 4vh;
+    cursor: pointer;
+  }
+
+  
+
+  .starbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+   
+  .starReviews .one {
+    color: rgb(255, 0, 0);
+  }
+   
+  .starReviews .two {
+    color: rgb(255, 106, 0);
+  }
+   
+  .starReviews .three {
+    color: rgb(255, 213, 0);
+  }
+   
+  .starReviews .four {
+    color: rgb(255, 213, 0);
+  }
+   
+  .starReviews .five {
+    color: rgb(24, 159, 14);
+  }
+
+  .reviewInputCard .starInput .star1:hover {
+    color: rgb(255, 0, 0);
+  }
+   
+  .reviewInputCard .starReviews .star2:hover {
+    color: rgb(255, 106, 0);
+  }
+   
+  .reviewInputCard .starReviews .star3:hover {
+    color: rgb(255, 213, 0);
+  }
+   
+  .reviewInputCard .starReviews .star4:hover {
+    color: rgb(255, 213, 0);
+  }
+   
+  .reviewInputCard .starReviews .star5:hover {
+    color: rgb(24, 159, 14);
+  }
+
+
+  
+
+  #output {
+    padding: 0px;
+  }
+
+  .reviewCards {
+    width: 85%;
+    padding: 0rem;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    align-items: last baseline;
+
+    
+  }
+
+  .reviewCards .review-section {
+    width: 90%;
+    align-items: end;
+    display: flex;
+    align-items: end;
+    flex-direction: column; 
+    gap:10px;
+  }
+
+  .reviewInputCard {
+    box-sizing:border-box;
+    align-self: flex-end;
+    margin: 0.5rem 1rem;
+    width: 90%;
+    align-items: end;
+    min-height: 80px;
+    height: fit-content;background: rgba(255, 255, 255, 0.842);
+    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+    backdrop-filter: blur( 18px );
+    -webkit-backdrop-filter: blur( 18px );
+    border: 1px solid rgba( 255, 255, 255, 0.18 );
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    z-index: 0;
+  }
+  .reviewAllCard {
+    box-sizing:border-box;
+    margin: 0rem 1rem;
+    width: 100%;
+    align-items: end;
+    min-height: 80px;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: last baseline;
+    
+  }
+  .reply-section {
+    width: 100%;
+  }
+  .replyAllCard {
+    box-sizing:border-box;
+    margin: 0rem;
+    width: 85%;
+    /* align-items: end; */
+    /* align-content: ; */
+    min-height: 80px;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: last baseline;
+    align-self: flex-end;
+  }
+  .reviewCard  {
+    background: rgba(255, 255, 255, 0.842);
+    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+    backdrop-filter: blur( 18px );
+    -webkit-backdrop-filter: blur( 18px );
+    border: 1px solid rgba( 255, 255, 255, 0.18 );
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    z-index: 0;
+    width: 100%;
+  }
+
+  .replyCard {
+    margin: 0.5rem 0rem 0rem;
+    width: 100%;
+    align-items: end;
+    min-height: 80px;
+    height: fit-content;
+    background: rgba(255, 255, 255, 0.842);
+    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+    backdrop-filter: blur( 18px );
+    -webkit-backdrop-filter: blur( 18px );
+    border: 1px solid rgba( 255, 255, 255, 0.18 );
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    z-index: 10;
+  }
+
+  .feed {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+  }
+
+  .user-card {
+    margin: 0rem 1em;
+    width: 90%;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 0px auto;
+    background: rgba(226, 222, 232, 0.184);
+    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+    position: sticky;
+}
+
+.user-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.user-card p, .user-card span {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.user-card p {
+    font-size: 14px;
+    color: #777;
+}
+
+  .reviewInputCard input, textarea {
+    background: none;
+    border: none;
+  }
+  textarea {
+    resize: none!important; /* Disables the resize handle */
+    /* padding-bottom: 10px !important; */
+  }
+
+
+  
+  input:focus, textarea:focus {
+    outline: none; /* Removes the default outline */
+    border: none;  /* Removes the default border (if any) */
+  }
+
+  .reviewInputCard .user-review {
+    width: 100%;
+    /* min-height: 30px; */
+  }
+
+  .reviewInputCard .review-rate {
+    width: 4rem;
+    height: 4rem;
+    font-size: 30px;
+    text-align: center;
+    /* background-color: #ffdeb1; */
+    border: 1px solid black;
+    border-radius: 5px;
+  }
+
+  .reviewInputCard button, .replyInputCard button {
+    border: none;
+    background: none;
+    background-color: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    padding: 0.3rem 1rem;
+    border-radius: 1.5rem;
+  }
+
+  a.job-link {
+    border: none;
+    background: none;
+    background-color: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 1.5rem;
+  }
+
+  .feed button:hover {
+  
+    backdrop-filter: blur(50px);
+  }
+  .reviewInputSection {
+    display: flex;
+    flex-direction: row;
+    align-items:start;
+    justify-content: space-between;
+    /* gap: 20px; */
+    padding: 10px 0px 0px 10px;
+  }
+
+  .replyInputSection {
+    display: flex;
+    flex-direction: row;
+    align-items:start;
+    justify-content: space-between;
+    /* gap: 20px; */
+    padding: 0px 0px 10px 10px;
+  }
+
+  .reviewInputSection > label{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+  
+  }
+
+  .reviewInputSection input {
+    text-align: center;
+    font-size: 1.5rem;
+  }
+
+  .replyInputSection textarea {
+    width: 100%;
+
+  }
+
+  .rating-display {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    /* background-color: #f0f8ff;  */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 7px 2px rgba(0, 0, 0, 0.2);
+    /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
+    font-family: Arial, sans-serif;
+  }
+  
+  .rating-number {
+    font-size: 2rem; /* Large number */
+    font-weight: bold;
+    /* color: rgb(79, 45, 135);  */
+    color: #9802a0;
+    margin: 0;
+  }
+  
+  .rating-text {
+    font-size: 0.9rem; /* Smaller text */
+    color: #555;
+    margin: 0;
+  }
+
+  .greyText {color: #626262 !important;}
+
+  .sticky {
+    position: sticky!important;
+    top: 0;
+    /* background-color: yellow; */
+    padding: 100px 10px;
+    z-index: 0;
+    /* font-size: 20px; */
+  } 
+
+  nav {
+    top: 0;
+    position: sticky !important;
+    z-index: 1000;
+    padding: 5px;
+  }
+
+  .loadingText {
+    text-align: start;
+  }
+
+  /* post company, job */
+  #jobPostingForm , #companyForm {
+    padding: 50px;
+    width: 40%;
+    margin: 20px auto;
+    /* background-color: #f7f7f7; */
+    background: rgba(255, 255, 255, 0.842);
+    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+    backdrop-filter: blur( 0px );
+    border-radius: 1rem;
+    z-index: -10;
+    font-family: Georgia, "Times New Roman", Times, serif ;
+    
+  }
+
+  #jobPostingForm input, #companyForm input, #jobPostingForm textarea, #companyForm textarea {
+    padding: 10px;
+    /* box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 ); */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    background: none;
+    background-color: transparent;
+    border: none;
+    border-radius: 15px;
+    width: 100%;
+  }
+
+  #jobPostingForm label , #companyForm label {
+    /* padding: 10px; */
+    font-family: Georgia, "Times New Roman", Times, serif ;
+    /* box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 ); */
+    font-size: 35;
+    font-weight: 500;
+  }
+
+  #jobPostingForm h1 , #companyForm h1 {
+    padding: 10px;
+    font-family: Georgia, "Times New Roman", Times, serif ;
+    /* box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 ); */
+    font-weight: 600;
+  }
+
+  #jobPostingForm button, #companyForm button  {
+    border: none;
+    background: none;
+    /* background-color: none; */
+    background-color: #dbd0fc ;
+    background-image: 
+        radial-gradient(at 47% 33%, hsl(60, 100%, 91%) 0, transparent 59%),
+        radial-gradient(at 82% 65%, hsl(51.22, 100%, 50%) 0, transparent 55%);
+    box-shadow: 0 0 5px rgba(138, 68, 151, 0.2);
+    padding: 0.8rem 1rem;
+    border-radius: 1.5rem;
+    width: 30%;
+  
+  }
+  #jobPostingForm button:hover, #companyForm button:hover {
+    backdrop-filter: blur(50px);
+    background-color: #fcebcd ;
+  }
+  /* backdrop-filter: blur(50px); */
+
+
+  #searchBar {
+    padding: 10px;
+    margin: 50px auto auto 20px;
+    /* border: none; */
+    border: 1px solid #ddd;
+    box-shadow: 0 0 5px rgba(19, 11, 21, 0.2);
+    /* background-color: none; */
+    /* background: none; */
+    border-radius: 10px;
+    background: rgba(226, 222, 232, 0.184);
+    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+    position: sticky;
+  }
